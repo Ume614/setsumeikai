@@ -1,0 +1,2 @@
+import { applications } from "@/data/applications";
+export function ApplicationCards(){return <div className="grid gap-3 md:grid-cols-2">{applications.map(a=><article key={a.school} className="rounded-xl border bg-white p-4"><h4 className="font-semibold">{a.school}</h4><p className="text-sm mt-1">{a.guide}</p><a href={a.url} target="_blank" rel="noopener noreferrer" className="mt-2 inline-block underline text-sm">公式リンク</a></article>)}</div>}

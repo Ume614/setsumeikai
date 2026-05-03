@@ -1,0 +1,2 @@
+import { downloads } from "@/data/downloads";import { events } from "@/data/events";
+export function DownloadsSection(){return <div className="rounded-2xl border bg-white p-5"><ul className="grid gap-2 md:grid-cols-2">{downloads.map(d=><li key={d.path}><a href={d.path} className="underline" download>{d.label}</a></li>)}</ul><h4 className="mt-4 font-semibold">個別ICS一覧</h4><div className="mt-2 grid gap-2 md:grid-cols-2">{events.map(e=><a className="text-sm underline" key={e.id} href={e.icsFile} download>{e.date} {e.school}</a>)}</div></div>}
