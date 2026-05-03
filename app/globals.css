@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@500;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Noto Sans JP', sans-serif;
+  color: #28354f;
+  background: linear-gradient(180deg, #fffdf8 0%, #fff 45%, #fdf7f5 100%);
+}
+
+h1,h2,h3 { font-family: 'M PLUS Rounded 1c', sans-serif; }
+
+.mincho { font-family: 'Shippori Mincho', serif; }

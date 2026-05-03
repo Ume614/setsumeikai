@@ -1,0 +1,4 @@
+import { events, lutherGrade6Ref } from "@/data/events";
+import { monthLabel } from "@/lib/utils";
+import { EventCard } from "./event-card";
+export function EventTimeline(){const grouped=events.reduce((a,e)=>{const k=monthLabel(e.date);(a[k]??=[]).push(e);return a;},{} as Record<string, typeof events>);return <div className="space-y-6">{Object.entries(grouped).map(([m,list])=><section key={m}><h3 className="mb-2 text-xl font-semibold">{m}</h3><div className="grid gap-3 md:grid-cols-2">{list.map(e=><EventCard key={e.id} e={e}/>)}</div></section>)}<aside className="rounded-xl border border-softGold bg-pinkBeige/40 p-4"><h4 className="font-semibold">参考枠（現小6限定）</h4><p className="text-sm mt-1">{lutherGrade6Ref.title}</p><p className="text-xs">{lutherGrade6Ref.note}</p><a href={lutherGrade6Ref.officialUrl} target="_blank" rel="noopener noreferrer" className="mt-2 inline-block underline text-sm">学校説明会ページ</a></aside></div>}
